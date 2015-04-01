@@ -2,7 +2,9 @@
 
 ## Pour les arguments optionnels
 Si on ne saisie aucun paramêtre optionnel
+
      -> Ex: --g --ar --t etc ...
+
      La playlist sera généré avec des morceaux de musique de tout les genres, selectionnés aléatoirement.
 
 Si on saisie un paramêtre optionnel mais sans la quantité ou le genre de l'argument voulue
