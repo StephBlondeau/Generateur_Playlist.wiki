@@ -11,3 +11,4 @@ Si on saisie un paramêtre optionnel mais sans la quantité ou le genre de l'arg
 Si on saisie un paramétre optionnel avec une quantité et un argument qui n'existe pas dans la base
    -> Ex: --g Rack 34
     La playlist ne sera pas généré et un message d'erreur sera affiché à l'utilisateur.
+
