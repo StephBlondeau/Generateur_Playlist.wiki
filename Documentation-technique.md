@@ -1,4 +1,3 @@
-#Règles de gestion sur les Arguments de la ligne de Commande.
 
 Documentation Technique
 =======================
